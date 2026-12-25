@@ -181,7 +181,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 
 <p>Diese Tabelle zeigt, was in den letzten sieben Tagen in der Deutsche Digitale Bibliothek hinzugekommen ist.</p>
-<div id="cc03a8e7" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-24T10:00:51.451271Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-24T10:00:51.451102Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-24T10:01:05.483101Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-24T10:01:05.482451Z&quot;}}" data-execution_count="1">
+<div id="cc03a8e7" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-25T10:03:49.086663Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-25T10:03:49.086505Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-25T10:04:01.455202Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-25T10:04:01.454459Z&quot;}}" data-execution_count="1">
 <details class="code-fold">
 <summary>Quelltext anzeigen</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
@@ -776,91 +776,77 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   from .autonotebook import tqdm as notebook_tqdm
 
 Gesamtfortschritt:   0%|          | 0/12 [00:00&lt;?, ?Schritt/s]
-Gesamtfortschritt:   8%|▊         | 1/12 [00:04&lt;00:44,  4.01s/Schritt]
+Gesamtfortschritt:   8%|▊         | 1/12 [00:06&lt;01:13,  6.67s/Schritt]
 
-Pivot-Ergebnis verarbeiten:   0%|          | 0/9 [00:00&lt;?, ?Dataset/s]
+Pivot-Ergebnis verarbeiten:   0%|          | 0/5 [00:00&lt;?, ?Dataset/s]
 
                                                                       
 
-Zusatzdaten je dataset_id laden:   0%|          | 0/9 [00:00&lt;?, ?Dataset/s]
+Zusatzdaten je dataset_id laden:   0%|          | 0/5 [00:00&lt;?, ?Dataset/s]
 
-Zusatzdaten je dataset_id laden:  11%|█         | 1/9 [00:00&lt;00:03,  2.46Dataset/s]
+Zusatzdaten je dataset_id laden:  20%|██        | 1/5 [00:00&lt;00:00,  6.73Dataset/s]
 
-Zusatzdaten je dataset_id laden:  22%|██▏       | 2/9 [00:00&lt;00:01,  4.08Dataset/s]
+Zusatzdaten je dataset_id laden:  40%|████      | 2/5 [00:00&lt;00:00,  7.14Dataset/s]
 
-Zusatzdaten je dataset_id laden:  33%|███▎      | 3/9 [00:03&lt;00:10,  1.69s/Dataset]
+Zusatzdaten je dataset_id laden:  60%|██████    | 3/5 [00:03&lt;00:03,  1.58s/Dataset]
 
-Zusatzdaten je dataset_id laden:  44%|████▍     | 4/9 [00:06&lt;00:10,  2.12s/Dataset]
+Zusatzdaten je dataset_id laden:  80%|████████  | 4/5 [00:03&lt;00:01,  1.10s/Dataset]
 
-Zusatzdaten je dataset_id laden:  56%|█████▌    | 5/9 [00:06&lt;00:05,  1.41s/Dataset]
-
-Zusatzdaten je dataset_id laden:  67%|██████▋   | 6/9 [00:07&lt;00:02,  1.00Dataset/s]
-
-Zusatzdaten je dataset_id laden:  78%|███████▊  | 7/9 [00:07&lt;00:01,  1.37Dataset/s]
-
-Zusatzdaten je dataset_id laden:  89%|████████▉ | 8/9 [00:07&lt;00:00,  1.74Dataset/s]
-
-Zusatzdaten je dataset_id laden: 100%|██████████| 9/9 [00:07&lt;00:00,  2.29Dataset/s]
+Zusatzdaten je dataset_id laden: 100%|██████████| 5/5 [00:04&lt;00:00,  1.35Dataset/s]
 
                                                                                    
-Gesamtfortschritt:  25%|██▌       | 3/12 [00:11&lt;00:34,  3.87s/Schritt]
+Gesamtfortschritt:  25%|██▌       | 3/12 [00:10&lt;00:29,  3.23s/Schritt]
 
-  0%|          | 0/19 [00:00&lt;?, ?it/s]
-100%|██████████| 19/19 [00:00&lt;00:00, 27517.88it/s]
-
-
-  0%|          | 0/19 [00:00&lt;?, ?it/s]
-
- 11%|█         | 2/19 [00:00&lt;00:01, 11.44it/s]
-
- 21%|██        | 4/19 [00:00&lt;00:01, 11.81it/s]
-
- 32%|███▏      | 6/19 [00:00&lt;00:01,  9.59it/s]
-
- 42%|████▏     | 8/19 [00:00&lt;00:01, 10.27it/s]
-
- 53%|█████▎    | 10/19 [00:01&lt;00:01,  8.20it/s]
-
- 58%|█████▊    | 11/19 [00:01&lt;00:01,  6.55it/s]
-
- 63%|██████▎   | 12/19 [00:01&lt;00:01,  6.41it/s]
-
- 68%|██████▊   | 13/19 [00:01&lt;00:00,  6.31it/s]
-
- 74%|███████▎  | 14/19 [00:01&lt;00:00,  6.17it/s]
-100%|██████████| 19/19 [00:01&lt;00:00, 10.11it/s]
-
-Gesamtfortschritt:  50%|█████     | 6/12 [00:13&lt;00:11,  1.88s/Schritt]
-
-  0%|          | 0/19 [00:00&lt;?, ?it/s]
-100%|██████████| 19/19 [00:00&lt;00:00, 58683.19it/s]
+  0%|          | 0/15 [00:00&lt;?, ?it/s]
+100%|██████████| 15/15 [00:00&lt;00:00, 21959.71it/s]
 
 
-  0%|          | 0/19 [00:00&lt;?, ?it/s]
+  0%|          | 0/15 [00:00&lt;?, ?it/s]
 
- 47%|████▋     | 9/19 [00:00&lt;00:00, 34.92it/s]
-100%|██████████| 19/19 [00:00&lt;00:00, 73.37it/s]
+ 13%|█▎        | 2/15 [00:00&lt;00:00, 14.08it/s]
 
-Gesamtfortschritt:  67%|██████▋   | 8/12 [00:13&lt;00:04,  1.24s/Schritt]
+ 27%|██▋       | 4/15 [00:00&lt;00:00, 13.93it/s]
 
-  0%|          | 0/19 [00:00&lt;?, ?it/s]
-100%|██████████| 19/19 [00:00&lt;00:00, 62503.35it/s]
+ 40%|████      | 6/15 [00:00&lt;00:01,  8.22it/s]
+
+ 53%|█████▎    | 8/15 [00:00&lt;00:00,  7.69it/s]
+
+ 60%|██████    | 9/15 [00:01&lt;00:00,  7.58it/s]
+
+ 67%|██████▋   | 10/15 [00:01&lt;00:00,  7.41it/s]
+100%|██████████| 15/15 [00:01&lt;00:00, 12.31it/s]
+
+Gesamtfortschritt:  50%|█████     | 6/12 [00:11&lt;00:09,  1.50s/Schritt]
+
+  0%|          | 0/15 [00:00&lt;?, ?it/s]
+100%|██████████| 15/15 [00:00&lt;00:00, 43721.03it/s]
 
 
-  0%|          | 0/19 [00:00&lt;?, ?it/s]
-100%|██████████| 19/19 [00:00&lt;00:00, 88252.24it/s]
+  0%|          | 0/15 [00:00&lt;?, ?it/s]
+
+ 33%|███▎      | 5/15 [00:00&lt;00:00, 33.49it/s]
+100%|██████████| 15/15 [00:00&lt;00:00, 99.54it/s]
+
+Gesamtfortschritt:  67%|██████▋   | 8/12 [00:12&lt;00:03,  1.02Schritt/s]
+
+  0%|          | 0/15 [00:00&lt;?, ?it/s]
+100%|██████████| 15/15 [00:00&lt;00:00, 44026.98it/s]
 
 
-  0%|          | 0/19 [00:00&lt;?, ?it/s]
-100%|██████████| 19/19 [00:00&lt;00:00, 87960.02it/s]
+  0%|          | 0/15 [00:00&lt;?, ?it/s]
+100%|██████████| 15/15 [00:00&lt;00:00, 66295.64it/s]
 
-Gesamtfortschritt: 100%|██████████| 12/12 [00:13&lt;00:00,  1.15s/Schritt]</code></pre>
+
+  0%|          | 0/15 [00:00&lt;?, ?it/s]
+100%|██████████| 15/15 [00:00&lt;00:00, 68311.14it/s]
+
+Gesamtfortschritt: 100%|██████████| 12/12 [00:12&lt;00:00,  1.01s/Schritt]</code></pre>
 </div>
 <div class="cell-output cell-output-display cell-output-markdown">
-<p><strong>Letzte Aktualisierung:</strong> 24.12.2026 um 10:01:05 Uhr</p>
+<p><strong>Letzte Aktualisierung:</strong> 25.12.2026 um 10:04:01 Uhr</p>
 </div>
 <div class="cell-output cell-output-display cell-output-markdown">
-<p><strong>Zeitraum:</strong> 17.12.2026 bis 25.12.2026</p>
+<p><strong>Zeitraum:</strong> 18.12.2026 bis 26.12.2026</p>
 </div>
 <div class="cell-output cell-output-display">
 <table class="dataframe caption-top table table-sm table-striped small" data-border="1">
@@ -978,26 +964,6 @@ Gesamtfortschritt: 100%|██████████| 12/12 [00:13&lt;00:00,  
 <td><a href="https://www.deutsche-digitale-bibliothek.de/organization/QUSSOOQ7T3T3VRBPPFQB5X7Y3A5K54R6" target="_blank">Ariadne – Archivverbund Mecklenburg-Vorpommern</a></td>
 </tr>
 <tr class="odd">
-<td><a href="https://www.deutsche-digitale-bibliothek.de/organization/NDNVX424LRMBVY64C6KSEXBSUTNB7VWC" target="_blank">Staatsarchiv München</a></td>
-<td>Archiv</td>
-<td>ead</td>
-<td>334586</td>
-<td>Bild (332), Ohne Digitalisat (334254)</td>
-<td><a href="https://www.deutsche-digitale-bibliothek.de/searchresults?query=dataset_id%3A05729beeedc53aab338dd27ecaf32592ba981e07" target="_blank">05729beeedc53aab338dd27ecaf32592ba981e07</a></td>
-<td>Gesamtlieferung (Findbuch) - EAD</td>
-<td><a href="https://www.deutsche-digitale-bibliothek.de/organization/NDNVX424LRMBVY64C6KSEXBSUTNB7VWC" target="_blank">Staatsarchiv München</a></td>
-</tr>
-<tr class="even">
-<td><a href="https://www.deutsche-digitale-bibliothek.de/organization/NDNVX424LRMBVY64C6KSEXBSUTNB7VWC" target="_blank">Staatsarchiv München</a></td>
-<td>Archiv</td>
-<td>ead</td>
-<td>694</td>
-<td>Ohne Digitalisat (694)</td>
-<td><a href="https://www.deutsche-digitale-bibliothek.de/searchresults?query=dataset_id%3A1caf864b780367332170aa5a9da4a72bb94afa69" target="_blank">1caf864b780367332170aa5a9da4a72bb94afa69</a></td>
-<td>Gesamtlieferung (Tektonik) - EAD</td>
-<td><a href="https://www.deutsche-digitale-bibliothek.de/organization/NDNVX424LRMBVY64C6KSEXBSUTNB7VWC" target="_blank">Staatsarchiv München</a></td>
-</tr>
-<tr class="odd">
 <td><a href="https://www.deutsche-digitale-bibliothek.de/organization/CCALFPWXSSMLHUI4EA3XQ4M2VUGTOUDN" target="_blank">Stadtarchiv der Hansestadt Stralsund</a></td>
 <td>Archiv</td>
 <td>ead</td>
@@ -1041,31 +1007,11 @@ Gesamtfortschritt: 100%|██████████| 12/12 [00:13&lt;00:00,  
 <td><a href="https://www.deutsche-digitale-bibliothek.de/organization/ARZ2OTHXQLQDZJWX425RXVKGIKJSWEYW" target="_blank">LVR-Amt für Denkmalpflege im Rheinland</a></td>
 <td>Denkmalpflege</td>
 <td>lido</td>
-<td>81</td>
-<td>Bild (81)</td>
-<td><a href="https://www.deutsche-digitale-bibliothek.de/searchresults?query=dataset_id%3A209045764365568PZJr" target="_blank">209045764365568PZJr</a></td>
-<td>Gesamtlieferung Q4 2026 Baedecker</td>
-<td><a href="https://www.deutsche-digitale-bibliothek.de/organization/ARZ2OTHXQLQDZJWX425RXVKGIKJSWEYW" target="_blank">LVR-Amt für Denkmalpflege im Rheinland</a></td>
-</tr>
-<tr class="even">
-<td><a href="https://www.deutsche-digitale-bibliothek.de/organization/ARZ2OTHXQLQDZJWX425RXVKGIKJSWEYW" target="_blank">LVR-Amt für Denkmalpflege im Rheinland</a></td>
-<td>Denkmalpflege</td>
-<td>lido</td>
 <td>7</td>
 <td>3D-Modell (7)</td>
 <td><a href="https://www.deutsche-digitale-bibliothek.de/searchresults?query=dataset_id%3A219533507183591lHen" target="_blank">219533507183591lHen</a></td>
 <td>Gesamtlieferung 3D Daten</td>
 <td><a href="https://www.deutsche-digitale-bibliothek.de/organization/ARZ2OTHXQLQDZJWX425RXVKGIKJSWEYW" target="_blank">LVR-Amt für Denkmalpflege im Rheinland</a></td>
-</tr>
-<tr class="odd">
-<td><a href="https://www.deutsche-digitale-bibliothek.de/organization/YDQTO6AYA3FZ42PIHRDL6OUFEZPLZE7A" target="_blank">Landesamt für Denkmalpflege Hessen</a></td>
-<td>Denkmalpflege</td>
-<td>lido</td>
-<td>53605</td>
-<td>Bild (39815), Ohne Digitalisat (13790)</td>
-<td><a href="https://www.deutsche-digitale-bibliothek.de/searchresults?query=dataset_id%3A2677940411249125zxPk" target="_blank">2677940411249125zxPk</a></td>
-<td>Gesamtlieferung Hessen</td>
-<td><a href="https://www.deutsche-digitale-bibliothek.de/organization/YDQTO6AYA3FZ42PIHRDL6OUFEZPLZE7A" target="_blank">Landesamt für Denkmalpflege Hessen</a></td>
 </tr>
 </tbody>
 </table>
