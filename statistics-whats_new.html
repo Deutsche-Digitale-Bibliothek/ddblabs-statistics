@@ -81,7 +81,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-572ae097587d2dd127cf956e26876fee.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-efbcfa13e169d95292860e273f893dc8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -181,7 +181,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 
 <p>Diese Tabelle zeigt, was in den letzten sieben Tagen in der Deutsche Digitale Bibliothek hinzugekommen ist.</p>
-<div id="cc03a8e7" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-25T10:03:49.086663Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-25T10:03:49.086505Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-25T10:04:01.455202Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-25T10:04:01.454459Z&quot;}}" data-execution_count="1">
+<div id="cc03a8e7" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-26T09:36:53.533696Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-26T09:36:53.533560Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-26T09:36:57.085437Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-26T09:36:57.084956Z&quot;}}" data-execution_count="1">
 <details class="code-fold">
 <summary>Quelltext anzeigen</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
@@ -776,77 +776,56 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   from .autonotebook import tqdm as notebook_tqdm
 
 Gesamtfortschritt:   0%|          | 0/12 [00:00&lt;?, ?Schritt/s]
-Gesamtfortschritt:   8%|▊         | 1/12 [00:06&lt;01:13,  6.67s/Schritt]
+Gesamtfortschritt:   8%|▊         | 1/12 [00:03&lt;00:36,  3.31s/Schritt]
 
-Pivot-Ergebnis verarbeiten:   0%|          | 0/5 [00:00&lt;?, ?Dataset/s]
+Pivot-Ergebnis verarbeiten: 0Dataset [00:00, ?Dataset/s]
 
-                                                                      
-
-Zusatzdaten je dataset_id laden:   0%|          | 0/5 [00:00&lt;?, ?Dataset/s]
-
-Zusatzdaten je dataset_id laden:  20%|██        | 1/5 [00:00&lt;00:00,  6.73Dataset/s]
-
-Zusatzdaten je dataset_id laden:  40%|████      | 2/5 [00:00&lt;00:00,  7.14Dataset/s]
-
-Zusatzdaten je dataset_id laden:  60%|██████    | 3/5 [00:03&lt;00:03,  1.58s/Dataset]
-
-Zusatzdaten je dataset_id laden:  80%|████████  | 4/5 [00:03&lt;00:01,  1.10s/Dataset]
-
-Zusatzdaten je dataset_id laden: 100%|██████████| 5/5 [00:04&lt;00:00,  1.35Dataset/s]
-
-                                                                                   
-Gesamtfortschritt:  25%|██▌       | 3/12 [00:10&lt;00:29,  3.23s/Schritt]
-
-  0%|          | 0/15 [00:00&lt;?, ?it/s]
-100%|██████████| 15/15 [00:00&lt;00:00, 21959.71it/s]
-
-
-  0%|          | 0/15 [00:00&lt;?, ?it/s]
-
- 13%|█▎        | 2/15 [00:00&lt;00:00, 14.08it/s]
-
- 27%|██▋       | 4/15 [00:00&lt;00:00, 13.93it/s]
-
- 40%|████      | 6/15 [00:00&lt;00:01,  8.22it/s]
-
- 53%|█████▎    | 8/15 [00:00&lt;00:00,  7.69it/s]
-
- 60%|██████    | 9/15 [00:01&lt;00:00,  7.58it/s]
-
- 67%|██████▋   | 10/15 [00:01&lt;00:00,  7.41it/s]
-100%|██████████| 15/15 [00:01&lt;00:00, 12.31it/s]
-
-Gesamtfortschritt:  50%|█████     | 6/12 [00:11&lt;00:09,  1.50s/Schritt]
-
-  0%|          | 0/15 [00:00&lt;?, ?it/s]
-100%|██████████| 15/15 [00:00&lt;00:00, 43721.03it/s]
-
-
-  0%|          | 0/15 [00:00&lt;?, ?it/s]
-
- 33%|███▎      | 5/15 [00:00&lt;00:00, 33.49it/s]
-100%|██████████| 15/15 [00:00&lt;00:00, 99.54it/s]
-
-Gesamtfortschritt:  67%|██████▋   | 8/12 [00:12&lt;00:03,  1.02Schritt/s]
-
-  0%|          | 0/15 [00:00&lt;?, ?it/s]
-100%|██████████| 15/15 [00:00&lt;00:00, 44026.98it/s]
-
-
-  0%|          | 0/15 [00:00&lt;?, ?it/s]
-100%|██████████| 15/15 [00:00&lt;00:00, 66295.64it/s]
-
-
-  0%|          | 0/15 [00:00&lt;?, ?it/s]
-100%|██████████| 15/15 [00:00&lt;00:00, 68311.14it/s]
-
-Gesamtfortschritt: 100%|██████████| 12/12 [00:12&lt;00:00,  1.01s/Schritt]</code></pre>
+                                                        </code></pre>
 </div>
 <div class="cell-output cell-output-display cell-output-markdown">
-<p><strong>Letzte Aktualisierung:</strong> 25.12.2026 um 10:04:01 Uhr</p>
+<p>Keine Treffer im gewählten Zeitraum gefunden.</p>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>
+
+Zusatzdaten je dataset_id laden: 0Dataset [00:00, ?Dataset/s]
+
+                                                             
+
+0it [00:00, ?it/s]
+0it [00:00, ?it/s]
+
+
+0it [00:00, ?it/s]
+0it [00:00, ?it/s]
+
+
+0it [00:00, ?it/s]
+0it [00:00, ?it/s]
+
+
+0it [00:00, ?it/s]
+0it [00:00, ?it/s]
+
+
+0it [00:00, ?it/s]
+0it [00:00, ?it/s]
+
+
+0it [00:00, ?it/s]
+0it [00:00, ?it/s]
+
+
+0it [00:00, ?it/s]
+0it [00:00, ?it/s]
+
+Gesamtfortschritt: 100%|██████████| 12/12 [00:03&lt;00:00,  3.60Schritt/s]</code></pre>
 </div>
 <div class="cell-output cell-output-display cell-output-markdown">
-<p><strong>Zeitraum:</strong> 18.12.2026 bis 26.12.2026</p>
+<p><strong>Letzte Aktualisierung:</strong> 26.12.2026 um 09:36:57 Uhr</p>
+</div>
+<div class="cell-output cell-output-display cell-output-markdown">
+<p><strong>Zeitraum:</strong> 19.12.2026 bis 27.12.2026</p>
 </div>
 <div class="cell-output cell-output-display">
 <table class="dataframe caption-top table table-sm table-striped small" data-border="1">
@@ -863,156 +842,6 @@ Gesamtfortschritt: 100%|██████████| 12/12 [00:12&lt;00:00,  
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
-<td><a href="https://www.deutsche-digitale-bibliothek.de/organization/ZYDP3SGUUVCR2Y5XD43PHPPO7F2AYHJ6" target="_blank">Archiv der Hansestadt Wismar</a></td>
-<td>Archiv</td>
-<td>ead</td>
-<td>78777</td>
-<td>Bild (13723), Ohne Digitalisat (224222)</td>
-<td><a href="https://www.deutsche-digitale-bibliothek.de/searchresults?query=dataset_id%3A9852443568795864fvqQ" target="_blank">9852443568795864fvqQ</a></td>
-<td>Gesamtlieferung (Findbuch) - EAD</td>
-<td><a href="https://www.deutsche-digitale-bibliothek.de/organization/QUSSOOQ7T3T3VRBPPFQB5X7Y3A5K54R6" target="_blank">Ariadne – Archivverbund Mecklenburg-Vorpommern</a></td>
-</tr>
-<tr class="even">
-<td><a href="https://www.deutsche-digitale-bibliothek.de/organization/ZYDP3SGUUVCR2Y5XD43PHPPO7F2AYHJ6" target="_blank">Archiv der Hansestadt Wismar</a></td>
-<td>Archiv</td>
-<td>ead</td>
-<td>36</td>
-<td>Ohne Digitalisat (467)</td>
-<td><a href="https://www.deutsche-digitale-bibliothek.de/searchresults?query=dataset_id%3A9852451953048222qjdJ" target="_blank">9852451953048222qjdJ</a></td>
-<td>Gesamtlieferung (Tektonik) - EAD</td>
-<td><a href="https://www.deutsche-digitale-bibliothek.de/organization/QUSSOOQ7T3T3VRBPPFQB5X7Y3A5K54R6" target="_blank">Ariadne – Archivverbund Mecklenburg-Vorpommern</a></td>
-</tr>
-<tr class="odd">
-<td><a href="https://www.deutsche-digitale-bibliothek.de/organization/V3UN3N7GBCDBPSQPGLUXL23FDTKYW2EG" target="_blank">Archiv des Landkreises Rostock</a></td>
-<td>Archiv</td>
-<td>ead</td>
-<td>17785</td>
-<td>Bild (13723), Ohne Digitalisat (224222)</td>
-<td><a href="https://www.deutsche-digitale-bibliothek.de/searchresults?query=dataset_id%3A9852443568795864fvqQ" target="_blank">9852443568795864fvqQ</a></td>
-<td>Gesamtlieferung (Findbuch) - EAD</td>
-<td><a href="https://www.deutsche-digitale-bibliothek.de/organization/QUSSOOQ7T3T3VRBPPFQB5X7Y3A5K54R6" target="_blank">Ariadne – Archivverbund Mecklenburg-Vorpommern</a></td>
-</tr>
-<tr class="even">
-<td><a href="https://www.deutsche-digitale-bibliothek.de/organization/V3UN3N7GBCDBPSQPGLUXL23FDTKYW2EG" target="_blank">Archiv des Landkreises Rostock</a></td>
-<td>Archiv</td>
-<td>ead</td>
-<td>244</td>
-<td>Ohne Digitalisat (467)</td>
-<td><a href="https://www.deutsche-digitale-bibliothek.de/searchresults?query=dataset_id%3A9852451953048222qjdJ" target="_blank">9852451953048222qjdJ</a></td>
-<td>Gesamtlieferung (Tektonik) - EAD</td>
-<td><a href="https://www.deutsche-digitale-bibliothek.de/organization/QUSSOOQ7T3T3VRBPPFQB5X7Y3A5K54R6" target="_blank">Ariadne – Archivverbund Mecklenburg-Vorpommern</a></td>
-</tr>
-<tr class="odd">
-<td><a href="https://www.deutsche-digitale-bibliothek.de/organization/PRAPRPB5O6UKF6JB3YG2RXPT5C6LCH5I" target="_blank">Joseph Beuys Archiv – Stiftung Museum Schloss Moyland</a></td>
-<td>Archiv</td>
-<td>ead</td>
-<td>161</td>
-<td>Ohne Digitalisat (161)</td>
-<td><a href="https://www.deutsche-digitale-bibliothek.de/searchresults?query=dataset_id%3A228746687189084WKZE" target="_blank">228746687189084WKZE</a></td>
-<td>Gesamtlieferung (Findbuch) - EAD</td>
-<td><a href="https://www.deutsche-digitale-bibliothek.de/organization/PRAPRPB5O6UKF6JB3YG2RXPT5C6LCH5I" target="_blank">Joseph Beuys Archiv – Stiftung Museum Schloss Moyland</a></td>
-</tr>
-<tr class="even">
-<td><a href="https://www.deutsche-digitale-bibliothek.de/organization/PRAPRPB5O6UKF6JB3YG2RXPT5C6LCH5I" target="_blank">Joseph Beuys Archiv – Stiftung Museum Schloss Moyland</a></td>
-<td>Archiv</td>
-<td>ead</td>
-<td>7</td>
-<td>Ohne Digitalisat (7)</td>
-<td><a href="https://www.deutsche-digitale-bibliothek.de/searchresults?query=dataset_id%3A285351810175804SHKt" target="_blank">285351810175804SHKt</a></td>
-<td>Gesamtlieferung (Tektonik) - EAD</td>
-<td><a href="https://www.deutsche-digitale-bibliothek.de/organization/PRAPRPB5O6UKF6JB3YG2RXPT5C6LCH5I" target="_blank">Joseph Beuys Archiv – Stiftung Museum Schloss Moyland</a></td>
-</tr>
-<tr class="odd">
-<td><a href="https://www.deutsche-digitale-bibliothek.de/organization/RJ2YLL3BILETYUNB6IZPKKPVBOUCWUG5" target="_blank">Kreisarchiv Nordwestmecklenburg</a></td>
-<td>Archiv</td>
-<td>ead</td>
-<td>22207</td>
-<td>Bild (13723), Ohne Digitalisat (224222)</td>
-<td><a href="https://www.deutsche-digitale-bibliothek.de/searchresults?query=dataset_id%3A9852443568795864fvqQ" target="_blank">9852443568795864fvqQ</a></td>
-<td>Gesamtlieferung (Findbuch) - EAD</td>
-<td><a href="https://www.deutsche-digitale-bibliothek.de/organization/QUSSOOQ7T3T3VRBPPFQB5X7Y3A5K54R6" target="_blank">Ariadne – Archivverbund Mecklenburg-Vorpommern</a></td>
-</tr>
-<tr class="even">
-<td><a href="https://www.deutsche-digitale-bibliothek.de/organization/RJ2YLL3BILETYUNB6IZPKKPVBOUCWUG5" target="_blank">Kreisarchiv Nordwestmecklenburg</a></td>
-<td>Archiv</td>
-<td>ead</td>
-<td>78</td>
-<td>Ohne Digitalisat (467)</td>
-<td><a href="https://www.deutsche-digitale-bibliothek.de/searchresults?query=dataset_id%3A9852451953048222qjdJ" target="_blank">9852451953048222qjdJ</a></td>
-<td>Gesamtlieferung (Tektonik) - EAD</td>
-<td><a href="https://www.deutsche-digitale-bibliothek.de/organization/QUSSOOQ7T3T3VRBPPFQB5X7Y3A5K54R6" target="_blank">Ariadne – Archivverbund Mecklenburg-Vorpommern</a></td>
-</tr>
-<tr class="odd">
-<td><a href="https://www.deutsche-digitale-bibliothek.de/organization/MZHKTVYAP7KCM3LTW7EHB5NALT7XOKBE" target="_blank">Müther-Archiv der Hochschule Wismar</a></td>
-<td>Archiv</td>
-<td>ead</td>
-<td>1496</td>
-<td>Bild (13723), Ohne Digitalisat (224222)</td>
-<td><a href="https://www.deutsche-digitale-bibliothek.de/searchresults?query=dataset_id%3A9852443568795864fvqQ" target="_blank">9852443568795864fvqQ</a></td>
-<td>Gesamtlieferung (Findbuch) - EAD</td>
-<td><a href="https://www.deutsche-digitale-bibliothek.de/organization/QUSSOOQ7T3T3VRBPPFQB5X7Y3A5K54R6" target="_blank">Ariadne – Archivverbund Mecklenburg-Vorpommern</a></td>
-</tr>
-<tr class="even">
-<td><a href="https://www.deutsche-digitale-bibliothek.de/organization/MZHKTVYAP7KCM3LTW7EHB5NALT7XOKBE" target="_blank">Müther-Archiv der Hochschule Wismar</a></td>
-<td>Archiv</td>
-<td>ead</td>
-<td>3</td>
-<td>Ohne Digitalisat (467)</td>
-<td><a href="https://www.deutsche-digitale-bibliothek.de/searchresults?query=dataset_id%3A9852451953048222qjdJ" target="_blank">9852451953048222qjdJ</a></td>
-<td>Gesamtlieferung (Tektonik) - EAD</td>
-<td><a href="https://www.deutsche-digitale-bibliothek.de/organization/QUSSOOQ7T3T3VRBPPFQB5X7Y3A5K54R6" target="_blank">Ariadne – Archivverbund Mecklenburg-Vorpommern</a></td>
-</tr>
-<tr class="odd">
-<td><a href="https://www.deutsche-digitale-bibliothek.de/organization/CCALFPWXSSMLHUI4EA3XQ4M2VUGTOUDN" target="_blank">Stadtarchiv der Hansestadt Stralsund</a></td>
-<td>Archiv</td>
-<td>ead</td>
-<td>68703</td>
-<td>Bild (13723), Ohne Digitalisat (224222)</td>
-<td><a href="https://www.deutsche-digitale-bibliothek.de/searchresults?query=dataset_id%3A9852443568795864fvqQ" target="_blank">9852443568795864fvqQ</a></td>
-<td>Gesamtlieferung (Findbuch) - EAD</td>
-<td><a href="https://www.deutsche-digitale-bibliothek.de/organization/QUSSOOQ7T3T3VRBPPFQB5X7Y3A5K54R6" target="_blank">Ariadne – Archivverbund Mecklenburg-Vorpommern</a></td>
-</tr>
-<tr class="even">
-<td><a href="https://www.deutsche-digitale-bibliothek.de/organization/CCALFPWXSSMLHUI4EA3XQ4M2VUGTOUDN" target="_blank">Stadtarchiv der Hansestadt Stralsund</a></td>
-<td>Archiv</td>
-<td>ead</td>
-<td>72</td>
-<td>Ohne Digitalisat (467)</td>
-<td><a href="https://www.deutsche-digitale-bibliothek.de/searchresults?query=dataset_id%3A9852451953048222qjdJ" target="_blank">9852451953048222qjdJ</a></td>
-<td>Gesamtlieferung (Tektonik) - EAD</td>
-<td><a href="https://www.deutsche-digitale-bibliothek.de/organization/QUSSOOQ7T3T3VRBPPFQB5X7Y3A5K54R6" target="_blank">Ariadne – Archivverbund Mecklenburg-Vorpommern</a></td>
-</tr>
-<tr class="odd">
-<td><a href="https://www.deutsche-digitale-bibliothek.de/organization/QBVL7UKAHULE2FT4M72MFNJTETM2DA3Z" target="_blank">Universität Greifswald. Universitätsarchiv</a></td>
-<td>Archiv</td>
-<td>ead</td>
-<td>48977</td>
-<td>Bild (13723), Ohne Digitalisat (224222)</td>
-<td><a href="https://www.deutsche-digitale-bibliothek.de/searchresults?query=dataset_id%3A9852443568795864fvqQ" target="_blank">9852443568795864fvqQ</a></td>
-<td>Gesamtlieferung (Findbuch) - EAD</td>
-<td><a href="https://www.deutsche-digitale-bibliothek.de/organization/QUSSOOQ7T3T3VRBPPFQB5X7Y3A5K54R6" target="_blank">Ariadne – Archivverbund Mecklenburg-Vorpommern</a></td>
-</tr>
-<tr class="even">
-<td><a href="https://www.deutsche-digitale-bibliothek.de/organization/QBVL7UKAHULE2FT4M72MFNJTETM2DA3Z" target="_blank">Universität Greifswald. Universitätsarchiv</a></td>
-<td>Archiv</td>
-<td>ead</td>
-<td>34</td>
-<td>Ohne Digitalisat (467)</td>
-<td><a href="https://www.deutsche-digitale-bibliothek.de/searchresults?query=dataset_id%3A9852451953048222qjdJ" target="_blank">9852451953048222qjdJ</a></td>
-<td>Gesamtlieferung (Tektonik) - EAD</td>
-<td><a href="https://www.deutsche-digitale-bibliothek.de/organization/QUSSOOQ7T3T3VRBPPFQB5X7Y3A5K54R6" target="_blank">Ariadne – Archivverbund Mecklenburg-Vorpommern</a></td>
-</tr>
-<tr class="odd">
-<td><a href="https://www.deutsche-digitale-bibliothek.de/organization/ARZ2OTHXQLQDZJWX425RXVKGIKJSWEYW" target="_blank">LVR-Amt für Denkmalpflege im Rheinland</a></td>
-<td>Denkmalpflege</td>
-<td>lido</td>
-<td>7</td>
-<td>3D-Modell (7)</td>
-<td><a href="https://www.deutsche-digitale-bibliothek.de/searchresults?query=dataset_id%3A219533507183591lHen" target="_blank">219533507183591lHen</a></td>
-<td>Gesamtlieferung 3D Daten</td>
-<td><a href="https://www.deutsche-digitale-bibliothek.de/organization/ARZ2OTHXQLQDZJWX425RXVKGIKJSWEYW" target="_blank">LVR-Amt für Denkmalpflege im Rheinland</a></td>
-</tr>
 </tbody>
 </table>
 </div>
